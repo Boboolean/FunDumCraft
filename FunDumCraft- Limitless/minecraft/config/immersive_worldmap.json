@@ -1,0 +1,13 @@
+{
+  "enableCaveView": true,
+  "autoCaveView": true,
+  "openingAnimation": true,
+  "showControls": true,
+  "rotationSensitivity": 0.4,
+  "detailDistance": 12.0,
+  "viewDistance": 48.0,
+  "retentionMinutes": 5,
+  "workerThreads": 0,
+  "version": 1,
+  "name": "immersive_worldmap"
+}

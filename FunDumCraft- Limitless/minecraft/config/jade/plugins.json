@@ -73,6 +73,16 @@
     "hamster_wheel": true,
     "boss_clay_soldier": true
   },
+  "jadeaddons.create": {
+    "filter": true,
+    "backtank_capacity": true,
+    "goggles.requires_goggles": true,
+    "goggles": false,
+    "blaze_burner": true,
+    "exact_block": true,
+    "goggles.detailed": false,
+    "placard": true
+  },
   "jade_access": {
     "held_item": true,
     "sign": true,
@@ -85,6 +95,41 @@
   },
   "create_aeronautics_automated_logistics": {
     "logistics_identity": true
+  },
+  "thaumaturge": {
+    "display.everfull_urns": "GOGGLES",
+    "display.crystalizers": "GOGGLES",
+    "display.tubes": "GOGGLES",
+    "display.node_transducers": "GOGGLES",
+    "display.golem_builders": "GOGGLES",
+    "display.void_siphons": "GOGGLES",
+    "display.reservoirs": "GOGGLES",
+    "display.focal_manipulators": "GOGGLES",
+    "display.flux_scrubbers": "GOGGLES",
+    "display.valves": "GOGGLES",
+    "display.crucibles": "GOGGLES",
+    "display.one_way_tubes": "GOGGLES",
+    "display.centrifuges": "GOGGLES",
+    "display.restricted_tubes": "GOGGLES",
+    "display.brain_jars": "GOGGLES",
+    "display.smelters": "GOGGLES",
+    "display.mirrors": "GOGGLES",
+    "display": true,
+    "display.nodes": "GOGGLES",
+    "display.advanced_alchemical_furnaces": "GOGGLES",
+    "display.thaumatoriums": "GOGGLES",
+    "display.jars": "GOGGLES",
+    "display.essentia_mirrors": "GOGGLES",
+    "display.vis_relays": "GOGGLES",
+    "display.spas": "GOGGLES",
+    "display.buffers": "GOGGLES",
+    "display.filter_tubes": "GOGGLES",
+    "display.alembics": "GOGGLES",
+    "display.infernal_furnaces": "GOGGLES",
+    "display.golems": "GOGGLES",
+    "display.potion_sprayers": "GOGGLES",
+    "display.deconstruction_tables": "GOGGLES",
+    "machine_icon": true
   },
   "jade": {
     "coordinates.rel": false,
@@ -100,27 +145,20 @@
   "redomesticate": {
     "collar_tag": true
   },
-  "occultism": {
-    "foliot": true,
-    "sacrificial": true
-  },
-  "iceandfire": {
-    "dragon_egg_entity": true,
-    "multipart": true,
-    "dragon": true,
-    "dragon_egg_block": true
-  },
   "balm": {
     "jade": true
   },
   "ars_nouveau": {
     "mob_jar": true
   },
-  "create_mobile_packages": {
-    "bee_port": true
+  "jadeaddons": {
+    "equipment_requirement": ""
   },
   "spawn": {
     "stickbug_as_item": true
+  },
+  "jadeaddons.lootr": {
+    "info": true
   },
   "quark": {
     "oretoise_eating_cooldown": true
@@ -132,11 +170,5 @@
   },
   "supplementaries": {
     "hat_stand": true
-  },
-  "naraka": {
-    "soul_smithing_block": true,
-    "nectarium_core": true,
-    "entity_data": true,
-    "soul_stabilizer": true
   }
 }

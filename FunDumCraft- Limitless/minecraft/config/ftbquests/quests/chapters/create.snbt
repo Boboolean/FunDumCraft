@@ -59,7 +59,7 @@
 			id: "567409D2A3DCBDD8"
 			tasks: [{
 				id: "4B804A9E7F5C3AA4"
-				item: { count: 1, id: "create_radar:radar_bearing" }
+				item: { components: { "ftbquests:missing_item": "create_radar:radar_bearing" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 0.5d
@@ -69,7 +69,7 @@
 			id: "5B7BF2778C168638"
 			tasks: [{
 				id: "0209F7F6945C95D8"
-				item: { count: 1, id: "createbigcannons:cannon_mount" }
+				item: { components: { "ftbquests:missing_item": "createbigcannons:cannon_mount" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -126,7 +126,7 @@
 			id: "20BC534382640D46"
 			tasks: [{
 				id: "215576492D757C7C"
-				item: { count: 1, id: "create_mobile_packages:portable_stock_ticker" }
+				item: { components: { "ftbquests:missing_item": "create_mobile_packages:portable_stock_ticker" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -136,7 +136,7 @@
 			id: "0E4707921C4EB42D"
 			tasks: [{
 				id: "4D3D18BA0F612E80"
-				item: { count: 1, id: "shield_generators:shield_generator" }
+				item: { components: { "ftbquests:missing_item": "shield_generators:shield_generator" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 2.5d

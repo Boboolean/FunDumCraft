@@ -1,7 +1,23 @@
 {
   "schemaVersion": 4,
   "defaultEmissiveLightLevel": 15,
-  "disabledEntries": [],
+  "disabledEntries": [
+    "ad_astra:glacio_coal_ore",
+    "ad_astra:venus_coal_ore",
+    "alexscaves:coprolith_coal_ore",
+    "antarchy:myrmite_coal_ore",
+    "minecraft:coal_ore",
+    "minecraft:deepslate_coal_ore",
+    "pastel:blackslag_coal_ore",
+    "pastel:coal_cluster",
+    "pastel:large_coal_bud",
+    "pastel:pure_coal_block",
+    "pastel:small_coal_bud",
+    "spelunkery:andesite_coal_ore",
+    "spelunkery:diorite_coal_ore",
+    "spelunkery:granite_coal_ore",
+    "spelunkery:tuff_coal_ore"
+  ],
   "namespaceModOverrides": {},
   "emissiveLightLevels": {}
 }

@@ -251,7 +251,7 @@
 			id: "30DC0E1949467EA0"
 			tasks: [{
 				id: "2C5C8A7DCBC05403"
-				item: { count: 1, id: "playertrackingcompass:player_tracking_compass" }
+				item: { components: { "ftbquests:missing_item": "playertrackingcompass:player_tracking_compass" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: -4.0d
@@ -283,7 +283,7 @@
 			id: "73EC7F15A82D7EF9"
 			tasks: [{
 				id: "21484A0500A1B928"
-				item: { count: 1, id: "nomadictents:golden_mallet" }
+				item: { components: { "ftbquests:missing_item": "nomadictents:golden_mallet" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: -4.0d
@@ -293,7 +293,7 @@
 			id: "25F676B568E4563F"
 			tasks: [{
 				id: "0654801E4DACBD62"
-				item: { count: 1, id: "spelunkery:magnetic_compass" }
+				item: { components: { "ftbquests:missing_item": "spelunkery:magnetic_compass" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: -5.0d
@@ -303,7 +303,7 @@
 			id: "7457589DC75FE014"
 			tasks: [{
 				id: "622BCB02E23A0E0E"
-				item: { count: 1, id: "map_atlases:atlas" }
+				item: { components: { "ftbquests:missing_item": "map_atlases:atlas" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: -5.0d
@@ -313,7 +313,7 @@
 			id: "058F9C380CACC494"
 			tasks: [{
 				id: "69EBF73D3F8FD74C"
-				item: { count: 1, id: "aeroclaims:claim_block" }
+				item: { components: { "ftbquests:missing_item": "aeroclaims:claim_block" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: -5.0d
@@ -351,7 +351,10 @@
 			tasks: [
 				{
 					icon: {
-						id: "molten_vents:dormant_molten_scorchia"
+						components: {
+							"ftbquests:missing_item": "molten_vents:dormant_molten_scorchia"
+						}
+						id: "ftbquests:missing_item"
 					}
 					id: "77F48F7A4C750543"
 					observation_type: "block"
@@ -362,7 +365,10 @@
 				}
 				{
 					icon: {
-						id: "molten_vents:dormant_molten_crimsite"
+						components: {
+							"ftbquests:missing_item": "molten_vents:dormant_molten_crimsite"
+						}
+						id: "ftbquests:missing_item"
 					}
 					id: "18FF60558EE15729"
 					observation_type: "block"
@@ -373,7 +379,10 @@
 				}
 				{
 					icon: {
-						id: "molten_vents:dormant_molten_scoria"
+						components: {
+							"ftbquests:missing_item": "molten_vents:dormant_molten_scoria"
+						}
+						id: "ftbquests:missing_item"
 					}
 					id: "2696A39F18E8F067"
 					observation_type: "block"
@@ -384,7 +393,10 @@
 				}
 				{
 					icon: {
-						id: "molten_vents:dormant_molten_veridium"
+						components: {
+							"ftbquests:missing_item": "molten_vents:dormant_molten_veridium"
+						}
+						id: "ftbquests:missing_item"
 					}
 					id: "0E3F52F514EFA6EC"
 					observation_type: "block"
@@ -395,7 +407,10 @@
 				}
 				{
 					icon: {
-						id: "molten_vents:dormant_molten_ochrum"
+						components: {
+							"ftbquests:missing_item": "molten_vents:dormant_molten_ochrum"
+						}
+						id: "ftbquests:missing_item"
 					}
 					id: "2B46C52EF5C65C82"
 					observation_type: "block"
@@ -406,7 +421,10 @@
 				}
 				{
 					icon: {
-						id: "molten_vents:dormant_molten_asurine"
+						components: {
+							"ftbquests:missing_item": "molten_vents:dormant_molten_asurine"
+						}
+						id: "ftbquests:missing_item"
 					}
 					id: "5C5E56CFF1C61115"
 					observation_type: "block"

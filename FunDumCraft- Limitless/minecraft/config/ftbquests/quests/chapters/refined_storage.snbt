@@ -12,7 +12,7 @@
 			id: "77707F5F4816F1BD"
 			tasks: [{
 				id: "66A2CD91CE4C8721"
-				item: { count: 1, id: "refinedstorage:controller" }
+				item: { components: { "ftbquests:missing_item": "refinedstorage:controller" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -22,7 +22,7 @@
 			id: "20B2D1F7301C0ED4"
 			tasks: [{
 				id: "57B65FC47849EC12"
-				item: { count: 1, id: "refinedstorage:disk_drive" }
+				item: { components: { "ftbquests:missing_item": "refinedstorage:disk_drive" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -32,7 +32,7 @@
 			id: "212AE4335CC05568"
 			tasks: [{
 				id: "51326FD70C235C49"
-				item: { count: 1, id: "refinedstorage:1k_storage_disk" }
+				item: { components: { "ftbquests:missing_item": "refinedstorage:1k_storage_disk" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 1.0d

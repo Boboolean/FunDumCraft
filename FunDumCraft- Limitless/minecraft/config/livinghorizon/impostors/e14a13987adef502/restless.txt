@@ -1,0 +1,2 @@
+quark:stoneling 22 ffffffffffffffff
+minecraft:glow_squid 22 7f

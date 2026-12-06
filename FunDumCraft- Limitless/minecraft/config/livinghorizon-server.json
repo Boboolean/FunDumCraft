@@ -7,5 +7,9 @@
   "hiddenPlayers": [],
   "hiddenDimensions": [],
   "shareOfflinePlayers": true,
-  "shareMobs": true
+  "offlineInTabList": true,
+  "shareMobs": true,
+  "seedMobs": true,
+  "seedMobRange": 512,
+  "shareSeed": false
 }

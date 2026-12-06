@@ -1,0 +1,34 @@
+# ImmersiveMaps Configuration File
+
+# --- Client Config ---
+# STANDARD (default) or FOLD to use folding waypoints for ImmersiveMaps waypoints.
+waypointDisplayType = "STANDARD"
+
+# Whether or not to show marker waypoints on the locator bar.
+showLocatorMarkers = true
+
+# Whether to show other players as in-world waypoints when holding a compass.
+showPlayersInWorldWithCompass = true
+
+# Hex color for compass waypoints. Defaults to white.
+compassWaypointColor = "#FFFFFF"
+
+# Hex color for recovery compass waypoints. Defaults to gray.
+recoveryCompassWaypointColor = "#888888"
+
+# --- Structure Colors ---
+# Hex color for each structure type. Defaults to white.
+villageWaypointColor = "#FFFFFF"
+templeWaypointColor = "#FFFFFF"
+monumentWaypointColor = "#FFFFFF"
+mansionWaypointColor = "#FFFFFF"
+trialChambersWaypointColor = "#FFFFFF"
+buriedTreasureWaypointColor = "#FFFFFF"
+swampHutWaypointColor = "#FFFFFF"
+
+# --- Server Config ---
+# Whether to send waypoints for structure markers on maps (e.g. Buried Treasure).
+sendStructureWaypoints = true
+
+# Whether to send waypoints for banner markers on maps.
+sendBannerWaypoints = true

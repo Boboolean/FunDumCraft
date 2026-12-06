@@ -1,10 +1,10 @@
 {
   "config_version": "2.0.43",
-  "config_datetime": "2026-10-27_16-01-09",
+  "config_datetime": "2026-11-01_01-33-19",
   "general": {
     "overlap_padding": 1,
     "enable_global_spacing_and_separation_modifier": true,
-    "global_spacing_and_separation_modifier": 2.0
+    "global_spacing_and_separation_modifier": 1.8
   },
   "structure_namespaces": [],
   "structures": [

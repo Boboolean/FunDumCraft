@@ -5,13 +5,13 @@
 # merchant_orders:custom is the virtual group for custom terminal trades.
 antarchy:computer_scientist	ALLOWED
 antarchy:pest_control	ALLOWED
+ars_nouveau:shady_wizard	ALLOWED
 betterarcheology:archeologist	ALLOWED
 dynamicvillage:hydraulic_engineer	ALLOWED
 dynamicvillage:mechanical_engineer	ALLOWED
 dynamicvillage:miner	ALLOWED
 dynamicvillage:train_mechanic	ALLOWED
 easel_does_it:artist	ALLOWED
-irons_jewelry:jeweler	ALLOWED
 merchant_orders:custom	ALLOWED
 minecraft:armorer	ALLOWED
 minecraft:butcher	ALLOWED

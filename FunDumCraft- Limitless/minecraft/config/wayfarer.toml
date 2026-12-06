@@ -1,0 +1,26 @@
+# Wayfarer Configuration File
+
+# --- General ---
+# Modifies the scale of waypoint rendering (0.5 to 2.0)
+waypointScale = 1.0
+
+# Customizes the format used for waypoint labels.
+# %s = Name, %d = Distance
+waypointLabelFormat = "%s (%dm)"
+
+# The maximum distance in blocks before a waypoint is hidden. Set to -1 for no limit.
+waypointViewDistance = -1
+
+# --- Animations ---
+# Options: LINEAR, EXPO_IN, EXPO_OUT, SPRING, BOUNCE
+waypointFadeInCurve = "EXPO_OUT"
+waypointFadeInDuration = 400
+waypointFadeOutCurve = "EXPO_OUT"
+waypointFadeOutDuration = 300
+
+# --- Visibility ---
+# For Labels and Icons: ALWAYS, HOVER (labels only), NEVER
+showWaypointLabels = "ALWAYS"
+showWaypointIcons = "ALWAYS"
+# For Locator icons: ALWAYS, HOLD, NEVER
+showLocatorIcons = "ALWAYS"
