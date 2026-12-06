@@ -3,6 +3,7 @@ minecraft/.ip_aeronautics
 minecraft/.mixin.out
 minecraft/.qmenu_opened.marker
 minecraft/.sable
+minecraft/BODGeneticsPacks
 minecraft/EffekseerNativeForJava.dll
 minecraft/Sable-Schematics
 minecraft/XaeroWaypoints_BACKUP240807
@@ -21,6 +22,7 @@ minecraft/emi.json
 minecraft/hs_err_pid12180.log
 minecraft/hs_err_pid17616.log
 minecraft/icon.png
+minecraft/immersiveworldmap
 minecraft/ldlib2
 minecraft/map_atlases
 minecraft/moddata
@@ -36,6 +38,9 @@ minecraft/saves
 minecraft/schematics
 minecraft/screenshots
 minecraft/server-resource-packs
+minecraft/servers.dat
+minecraft/servers.dat_old
+minecraft/simplebackups
 minecraft/temp_image_dump.png
 minecraft/texturepacks
 minecraft/usercache.json

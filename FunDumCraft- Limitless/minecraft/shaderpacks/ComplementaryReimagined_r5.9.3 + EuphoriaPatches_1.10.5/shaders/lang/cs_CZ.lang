@@ -102,7 +102,7 @@ value.info18.0=
 option.info18.comment=Děkujeme za instalaci Euphoria Patches :)
 
 option.info19=§aNOVÁ AKTUALIZACE
-value.info19.0=§cX.Y.Z §r->§a X.Y.Z
+value.info19.0=§c1.10.5 §r->§a 1.11.4
 option.info19.comment=Je dostupná nová verze modu EuphoriaPatcher. Stáhni si ji z Modrinthu: https://euphoriapatches.com/download.
 
 option.info20=

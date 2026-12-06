@@ -1,0 +1,18 @@
+filename = 'individualkeepinventory-2.3.0.jar'
+name = 'Individual KeepInventory'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.3.0'
+
+[download]
+hash = '70b787d8d9ef5c5c3183a5def5ed3eda82a55eaec6434954bf088f09e6ffa19ca878901807754bba917c4abeb396725672796620aceb482c6951ace390c7046d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/SjnfFoPg/versions/OznYNXbx/individualkeepinventory-2.3.0.jar'
+
+[update.modrinth]
+mod-id = 'SjnfFoPg'
+version = 'OznYNXbx'

@@ -1,0 +1,18 @@
+filename = 'legendaryinventory-neoforge-1.21.1-1.2.13.jar'
+name = 'Legendary Inventory'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'legendaryinventory-neoforge-1.21.1-1.2.13.jar'
+
+[download]
+hash = '00efd18d1891add358ecd03ade4606f010473c74'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9833821
+project-id = 1694173

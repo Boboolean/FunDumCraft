@@ -1,0 +1,18 @@
+filename = 'betterbastions-1.0.0+neoforge-1.21.1.jar'
+name = "TONI's Better Bastions: Nether Bastion Remnant Overhaul (NeoForge)"
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'betterbastions-1.0.0+neoforge-1.21.1.jar'
+
+[download]
+hash = '4b9fc7c562e246b59281da6560b3c901dc15918c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8988949
+project-id = 1713723
