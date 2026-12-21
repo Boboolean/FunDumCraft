@@ -79,7 +79,7 @@
 			id: "18024FE105D3E38A"
 			tasks: [{
 				id: "5B9B872579F22F37"
-				item: { count: 1, id: "sable_schematic_api:camera" }
+				item: { components: { "ftbquests:missing_item": "sable_schematic_api:camera" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 1.0d
@@ -89,7 +89,7 @@
 			id: "5080C29FF3EF0E9B"
 			tasks: [{
 				id: "1430D09777BDFB71"
-				item: { count: 1, id: "createaddition:alternator" }
+				item: { components: { "ftbquests:missing_item": "createaddition:alternator" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -100,22 +100,22 @@
 			tasks: [
 				{
 					id: "43771C6C6DC33BDD"
-					item: { count: 1, id: "simulatedhoses:hose_winch" }
+					item: { components: { "ftbquests:missing_item": "simulatedhoses:hose_winch" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "587B004EBAA457ED"
-					item: { count: 1, id: "simulatedhoses:hose_connector" }
+					item: { components: { "ftbquests:missing_item": "simulatedhoses:hose_connector" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "1CB1B664339EC3BC"
-					item: { count: 1, id: "simulatedhoses:fluid_quick_connect" }
+					item: { components: { "ftbquests:missing_item": "simulatedhoses:fluid_quick_connect" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "432940441E9FFF79"
-					item: { count: 1, id: "simulatedhoses:hose_coupler" }
+					item: { components: { "ftbquests:missing_item": "simulatedhoses:hose_coupler" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]

@@ -161,7 +161,10 @@
 		}
 		{
 			icon: {
-				id: "handcrafted:mangrove_fancy_bed"
+				components: {
+					"ftbquests:missing_item": "handcrafted:mangrove_fancy_bed"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "2FED79DD35F200FD"
 			tasks: [{

@@ -4,7 +4,7 @@
 	#ICON: a bag icon to the right of the hotbar shows the weight in percent, hold the show weight key for the exact numbers.
 	#OFF: never show the weight bar.
 	#Allowed Values: FLASH, ALWAYS, ICON, OFF
-	weightBar = "FLASH"
+	weightBar = "ICON"
 	#True once the weight icon was placed by hand from the Options menu of the inventory weight bar.
 	#While false the icon sits next to the hotbar and moves aside for the offhand slot, the attack indicator and the LSO body damage mannequin.
 	iconMoved = false
@@ -25,9 +25,9 @@
 	itemWeight = true
 
 [inventory]
-	#Show the scroll bar next to the extended inventory rows. Toggled in game with the button on the weight bar.
-	scrollBarVisible = false
 	#Show 9 inventory rows on the player inventory screen, covering the crafting and armor area. Toggled in game with the expand key.
 	inventoryExpanded = false
+	#Show the scroll bar next to the extended inventory rows. Toggled in game with the button on the weight bar.
+	scrollBarVisible = false
 	#Slide the extra rows in and out when the expand key is pressed instead of switching instantly.
 	expandAnimation = true

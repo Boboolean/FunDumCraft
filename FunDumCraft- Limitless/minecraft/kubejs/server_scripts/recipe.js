@@ -75,7 +75,9 @@ ServerEvents.recipes(event => {
         'endermanoverhaul:ender_pearl',
         'aperture_innovations:concrete_surface_block',
         'tempad:time_steel_shaped',
-        'tempad:time_steel_create'
+        'tempad:time_steel_create',
+        'thaumaturge:plate_brass',
+        'thaumaturge:plate_iron'
 
     ].forEach((recipeID) => event.remove({id: recipeID}));
     

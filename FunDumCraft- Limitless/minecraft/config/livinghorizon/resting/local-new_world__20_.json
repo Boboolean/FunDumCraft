@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "players": [
+    {
+      "name": "Valerescence",
+      "id": "78aef351-47f9-4603-85ec-50bb6dfffb49",
+      "textures": "ewogICJ0aW1lc3RhbXAiIDogMTc5NzIxODQyMjY1MSwKICAicHJvZmlsZUlkIiA6ICI3OGFlZjM1MTQ3Zjk0NjAzODVlYzUwYmI2ZGZmZmI0OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJWYWxlcmVzY2VuY2UiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTE0ODk1MDNkYWMzOGZkNzM1NmE3YzM5ODQ3OTQ1MDMyNmJlMjFhZmM1YzExZjI3MjFkMTJmYzQ5NjA1YjciCiAgICB9CiAgfQp9",
+      "signature": "rO4pMusIfiyZ7QhO3zZmPFJuwCoMbREtecicgOSNP22VkcVE7nTI6OkL4oQatPvCDLmxqVmTGR3/VEYN/0URPsfC1pddCs4cD57/lRoEfajvYvlOAkLcG8GFc1/F15JIRm0p6ip1s5RIzP5p+xEMuJiM8tX1CAkMjJktoOecYUB5B99DIx7RkHrYTv4+LYKVRXS3zWYcUWMWVz8scKZi2NLWZfQmEZ4xNwpRUYMVbK0yyDdLZMX6du37gLvhCwDM+/UGt5AfWF0zHdrw08F7oZPzv9iW9M7vA3fT0ahgK0rb0Wdb6uGN2uS+sOP6FrLdD0mhA5FJOBVWwQVFrv0H4CWj44OOByOfDQcVvtTquAcssad1y5tM3SyYZFBRf69YmEvPP5jMaJwlIksPM6KhtCTS/bevWpeVg77v0xIOl5cJndPwl4M/jL+2sAXaCE7HuurPWzmDnANdj8JOuHodfnz+JjiRyyZs2uf2c1T6iLteKVqfXvY+09SopQKrl2QweiSPYpG4R/tNAcIlEyLmEsjkTwGgLs5wY5yV+LVUaqK7Xue0XNMjcSyykELN15QSzZDDceRaH3q9TVyoYSx/9mwV+VFbn4Xja5TnJuu37O0kwPogfc61gotbHbRJ5nnCuyv0jdqrfD02rhQTnLZ21JG3glUIM6hWXNpiPGT+Id0\u003d",
+      "dimension": "minecraft:overworld",
+      "x": -454.0737593313799,
+      "y": 95.0,
+      "z": -1372.19114850127,
+      "yaw": 26.71875,
+      "lastSeen": 1797222062563,
+      "gear": [
+        "{components:{\"minecraft:damage\":99,\"minecraft:enchantments\":{levels:{\"minecraft:sharpness\":1}}},count:1,id:\"minecraft:iron_sword\"}",
+        "{components:{\"minecraft:damage\":101},count:1,id:\"minecraft:shield\"}",
+        "{components:{\"minecraft:damage\":69},count:1,id:\"minecraft:iron_boots\"}",
+        "{components:{\"minecraft:damage\":78},count:1,id:\"minecraft:iron_leggings\"}",
+        "{components:{\"minecraft:damage\":39,\"minecraft:enchantments\":{levels:{\"ars_nouveau:mana_boost\":1}},\"minecraft:trim\":{material:\"antarchy:nightmare_scale\",pattern:\"minecraft:tide\"}},count:1,id:\"minecraft:iron_chestplate\"}",
+        "{components:{\"minecraft:damage\":78},count:1,id:\"minecraft:iron_helmet\"}"
+      ]
+    },
+    {
+      "name": "Mallacorn2005",
+      "id": "e045c41d-d7ba-4294-b57f-df6ad41dd280",
+      "textures": "ewogICJ0aW1lc3RhbXAiIDogMTc5NzM5ODI5ODk4OSwKICAicHJvZmlsZUlkIiA6ICJlMDQ1YzQxZGQ3YmE0Mjk0YjU3ZmRmNmFkNDFkZDI4MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNYWxsYWNvcm4yMDA1IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI2ZjI3MDJjMzAxMDlkNTcxZjBhMjYzNmZmYjQ2M2I5ZDMwNWU2ZTU1YjRjMmIxYmY0MDMwNWM2ZWY0ZDZlMTQiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ\u003d\u003d",
+      "signature": "TPfxfPB/a+IlEfmsnVg9Quc755uB372ohJBrszBl/s3o5DDF24McWqCiaISx/N2ixjBAayHZQOiiIm7c/H4pPtY0wfv/gJ1MZdYpuY7rhUFQNQgzA2dr7wSnPb8RQs+ilQ/qqAPRuTEmozEgYhUp50aKkaQmKuHZRhdJNQrqImK63VfE/6p+roBd8LfYKVL2rIFaR6ZfVym9X5qq60JveDYvWG7rtX8MBboCPG7ffJ3Cg5tENKMrrHZ2krFuCc9C2/sXl7wtKy0JN+GFSiI5tOzmQSoe3KsaLo9LxtsoxmzWOkhQHnfrZEAh470L+xeLy6mfcLyfr0DCNYfedVrp5k8AMMhBAjJu3hLM7uuur2Hnsbzo0XnmtkKqlTqS1mF909RxYOp6L6KNF/pPWda/vEXZAC+W+8KFm0HKPStDiVk5uTl2lSNLX9PU/wHHLrSnBlIQAUPuwzEPmpvoiCUNqQaU2pwPq8hY/AtdTP90p01z3G64ZFmSPDvxFaLRTBX7u9AdnvJleixtL1hXiY1STgLNENGWEsotRNlzBAG58I41ILCUoRFNrC+9NtFXPK6/RcWf29Ttiwwuxld+/MrVsv7VbXBKAvEeA5UwTZ9WwOjICdvVcLi4+Nlawq7wA2MljhDFMERlD+COT3zDyotfexXVktEG9Nl4ONIa9gl/XRc\u003d",
+      "dimension": "minecraft:overworld",
+      "x": -414.67004710076566,
+      "y": 100.00000544825396,
+      "z": -1343.5106362554168,
+      "yaw": 11.25,
+      "lastSeen": 1797398333784,
+      "gear": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "{count:1,id:\"create:goggles\"}"
+      ],
+      "rest": {
+        "x": -414.67004710076566,
+        "y": 94.0,
+        "z": -1343.5106362554168,
+        "boat": false
+      }
+    }
+  ]
+}

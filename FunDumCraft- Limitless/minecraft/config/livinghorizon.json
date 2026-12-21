@@ -2561,10 +2561,18 @@
     "thaumaturge:turret_crossbow",
     "thaumaturge:turret_crossbow_advanced",
     "thaumaturge:arcane_bore",
-    "thaumaturge:eldritch_hierophant"
+    "thaumaturge:eldritch_hierophant",
+    "create:stationary_contraption",
+    "create:seat"
   ],
-  "knownVehicles": [],
-  "seatedVehicles": [],
+  "knownVehicles": [
+    "create:stationary_contraption",
+    "create:seat"
+  ],
+  "seatedVehicles": [
+    "create:stationary_contraption",
+    "create:seat"
+  ],
   "optViewCulling": true,
   "optTinyCulling": true,
   "optLazyDepth": true,

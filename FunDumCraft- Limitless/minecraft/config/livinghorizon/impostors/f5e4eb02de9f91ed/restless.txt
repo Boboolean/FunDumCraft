@@ -1,0 +1,10 @@
+quark:stoneling 22 ffffffffffffffff
+alexsmobs:seagull 24 ffffffffffffffff
+alexsmobs:seagull 23 1
+spawn:hamster 27 1
+spawn:coastal_crab 32 1
+spawn:coastal_crab 33 3ff
+spawn:coastal_crab 34 ffffffffffffffff
+spawn:coastal_crab 26 3ff
+spawn:coastal_crab 35 ffffffffffffffff
+terramity:cave_gnome 18 4

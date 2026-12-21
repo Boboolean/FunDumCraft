@@ -1,1 +1,0 @@
-quark:stoneling 22 ffffffffffffffff

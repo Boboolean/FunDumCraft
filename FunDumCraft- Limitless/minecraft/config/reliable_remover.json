@@ -22,6 +22,7 @@
   "showEmiChatMessages": true,
   "reloadAfterRemoval": false,
   "blacklistedItems": [
+    "handcrafted:wood_bowl",
     "antarchy:portal_gun_laynce",
     "antarchy:portal_gun_craisin",
     "antarchy:portal_gun_p_body",
@@ -114,17 +115,6 @@
     "quark:carrot_crate",
     "quark:golden_carrot_crate",
     "quark:beetroot_crate",
-    "cratedelight:apple_crate",
-    "sophisticatedbackpacks:advanced_feeding_upgrade",
-    "sophisticatedbackpacks:feeding_upgrade",
-    "sophisticatedbackpacks:alchemy_upgrade",
-    "sophisticatedbackpacks:advanced_alchemy_upgrade",
-    "sophisticatedbackpacks:survival_infinity_upgrade",
-    "sophisticatedstorage:feeding_upgrade",
-    "sophisticatedstorage:advanced_feeding_upgrade",
-    "sophisticatedstorage:infinity_upgrade",
-    "sophisticatedstorage:survival_infinity_upgrade",
-    "sophisticatedstorage:alchemy_upgrade",
-    "sophisticatedstorage:advanced_alchemy_upgrade"
+    "cratedelight:apple_crate"
   ]
 }

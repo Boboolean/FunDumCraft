@@ -17,7 +17,7 @@
     "ttsMode": "PRESS",
     "previewOverlay": true,
     "displayTooltip": true,
-    "displayBlocks": true,
+    "displayBlocks": false,
     "displayEntities": true
   },
   "overlay": {
